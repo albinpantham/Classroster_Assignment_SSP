@@ -34,7 +34,7 @@ public class TeacherDaoDB implements TeacherDao {
         Integer x = 2, y = 9;
         String val1 = x.toString();
         String val2 = y.toString();
-        final String GET_ALL_TEACHERS = "SELECT * FROM teacher where id between "+val1+" and "+val2;
+        final String GET_ALL_TEACHERS = "SELECT * FROM teacher";
         return jdbc.query(GET_ALL_TEACHERS, new TeacherMapper());
     }
 
